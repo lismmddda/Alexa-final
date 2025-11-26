@@ -1,0 +1,321 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "slots": [
+            {
+              "name": "TIPO_RECETA",
+              "type": "tipoReceta"
+            }
+          ],
+          "name": "MostrarRecetasIntent",
+          "samples": [
+            "qué tipo de {TIPO_RECETA} hay",
+            "muéstrame recetas de {TIPO_RECETA}",
+            "qué {TIPO_RECETA} tienes",
+            "quiero ver {TIPO_RECETA}",
+            "muéstrame {TIPO_RECETA}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "ingrediente",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "BuscarRecetaIntent",
+          "samples": [
+            "busca recetas con {ingrediente}",
+            "quiero recetas con {ingrediente}",
+            "dame recetas con {ingrediente}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "nombreReceta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "DetalleRecetaIntent",
+          "samples": [
+            "dame la receta del {nombreReceta}",
+            "quiero detalles de {nombreReceta}",
+            "enséñame la receta de {nombreReceta}",
+            "cómo se prepara {nombreReceta}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "ingrediente",
+              "type": "AMAZON.SearchQuery"
+            },
+            {
+              "name": "tipoReceta",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "BuscarRecetasConResumenIntent",
+          "samples": [
+            "busca recetas con {ingrediente}",
+            "quiero recetas con {ingrediente}",
+            "dame recetas con {ingrediente}",
+            "dame un resumen de recetas con {ingrediente}",
+            "quiero ver recetas con {ingrediente}",
+            "buscame recetas de {tipoReceta}",
+            "resumen de recetas de {tipoReceta}"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "ResumenRecetasIntentHandler",
+          "samples": [
+            "mostrame un resumen de recetas",
+            "quiero un resumen de recetas",
+            "resumen de recetas",
+            "dame un resumen de recetas"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "values": [
+            {
+              "name": {
+                "value": "bebidas"
+              }
+            },
+            {
+              "name": {
+                "value": "platillos"
+              }
+            },
+            {
+              "name": {
+                "value": "postres"
+              }
+            }
+          ],
+          "name": "AMAZON.Food"
+        },
+        {
+          "values": [
+            {
+              "name": {
+                "value": "bebidas"
+              }
+            },
+            {
+              "name": {
+                "value": "platillos"
+              }
+            },
+            {
+              "name": {
+                "value": "postres"
+              }
+            }
+          ],
+          "name": "tipoReceta"
+        },
+        {
+          "values": [
+            {
+              "name": {
+                "value": "accesorios"
+              }
+            },
+            {
+              "name": {
+                "value": "chaquetas"
+              }
+            },
+            {
+              "name": {
+                "value": "vestidos"
+              }
+            },
+            {
+              "name": {
+                "value": "zapatos"
+              }
+            },
+            {
+              "name": {
+                "value": "camisas"
+              }
+            },
+            {
+              "name": {
+                "value": "pantalones"
+              }
+            }
+          ],
+          "name": "categoriaRopa"
+        },
+        {
+          "values": [
+            {
+              "name": {
+                "synonyms": [
+                  "jeans, vaqueros"
+                ],
+                "value": "pantalones"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "playeras",
+                  "blusas"
+                ],
+                "value": "camisas"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "tenis",
+                  "calzado"
+                ],
+                "value": "zapatos"
+              }
+            },
+            {
+              "name": {
+                "value": "vestidos"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "abrigos",
+                  "chamarras"
+                ],
+                "value": "chaquetas"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "cinturones",
+                  "bufandas"
+                ],
+                "value": "accesorios"
+              }
+            }
+          ],
+          "name": "CLOTHING_TYPE"
+        },
+        {
+          "values": [
+            {
+              "name": {
+                "value": "postres"
+              }
+            },
+            {
+              "name": {
+                "value": "platillos"
+              }
+            },
+            {
+              "name": {
+                "value": "bebidas"
+              }
+            }
+          ],
+          "name": "TipoRecetaType"
+        },
+        {
+          "values": [
+            {
+              "name": {
+                "synonyms": [
+                  "tres leches",
+                  "pastel tres leches"
+                ],
+                "value": "pastel de tres leches"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "fajitas de pollo con verduras",
+                  "fajitas pollo"
+                ],
+                "value": "fajitas de pollo"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "bebida horchata",
+                  "horchata"
+                ],
+                "value": "agua de horchata"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "brownie",
+                  "pastel de chocolate"
+                ],
+                "value": "brownies"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "flan de vainilla",
+                  "flan"
+                ],
+                "value": "flan napolitano"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "pasta pesto",
+                  "espagueti al pesto"
+                ],
+                "value": "pasta al pesto"
+              }
+            },
+            {
+              "name": {
+                "synonyms": [
+                  "enchiladas verdes",
+                  "enchiladas"
+                ],
+                "value": "enchiladas verdes"
+              }
+            }
+          ],
+          "name": "nombreReceta"
+        }
+      ],
+      "invocationName": "chef virtual"
+    }
+  }
+}
